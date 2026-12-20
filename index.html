@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="music-player">
+
+        <header>
+            <h1>Music Player</h1>
+            <p>Your personal music space</p>
+        </header>
+
+        <section class="song-info">
+
+            <div class="album-art">
+                <img id="cover-image" src="images/cover1.jpg" alt="Album cover">
+            </div>
+
+            <h2 id="song-title">Song Title</h2>
+            <p id="artist-name">Artist Name</p>
+
+        </section>
+
+        <audio id="audio"></audio>
+
+        <section class="audio-controls">
+
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+
+                <input type="range" id="progress" value="0" min="0" max="100">
+
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="buttons">
+                <button id="previous" type="button">⏮</button>
+                <button id="play" type="button">▶</button>
+                <button id="next" type="button">⏭</button>
+            </div>
+
+            <div class="volume-control">
+                <label for="volume">Volume</label>
+                <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+            </div>
+
+        </section>
+
+        <section class="playlist">
+            <h3>Playlist</h3>
+            <ul id="playlist"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
